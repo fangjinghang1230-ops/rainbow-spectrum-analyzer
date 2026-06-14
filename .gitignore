@@ -1,0 +1,14 @@
+﻿# IDE
+.idea/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# 生成的频谱图
+spectrum_*.png
+
+# OS
+Thumbs.db
+.DS_Store
